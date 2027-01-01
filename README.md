@@ -1,4 +1,4 @@
-# 🪶 Feather Client for BSS
+# 🪶 Feather Client for BSS v0.2
 
 Лёгкий макрос для **Bee Swarm Simulator**, который не убивает слабые устройства.
 Без тяжёлых обфускаторов и лишней нагрузки — просто работает.
