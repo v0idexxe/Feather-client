@@ -1,4 +1,4 @@
-# 🪶 Feather Client for BSS v0.2      Status: ✅Working
+# 🪶 Feather Client for BSS v0.2      Status: 🟨Updating
 
 Лёгкий макрос для **Bee Swarm Simulator**, который не убивает слабые устройства.
 Без тяжёлых обфускаторов и лишней нагрузки — просто работает.
